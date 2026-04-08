@@ -1,0 +1,169 @@
+body, html { 
+    margin: 0; 
+    padding: 0; 
+    font-family: 'Poppins', sans-serif; 
+    background: #fff5f7; 
+    overflow: hidden; 
+    height: 100vh; 
+}
+
+/* --- BAIT SITE --- */
+#skincare-site { 
+    height: 100vh; 
+    overflow-y: auto; 
+}
+.header { 
+    background: #be185d; 
+    color: white; 
+    padding: 20px; 
+    text-align: center; 
+}
+.product-grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+    gap: 20px; 
+    padding: 30px; 
+    max-width: 1200px; 
+    margin: auto; 
+}
+.card { 
+    background: white; 
+    border-radius: 12px; 
+    padding: 15px; 
+    text-align: center; 
+    border: 1px solid #fce7f3; 
+}
+.card img { 
+    width: 100%; 
+    height: 200px; 
+    object-fit: cover; 
+    border-radius: 8px; 
+}
+.price { 
+    color: #db2777; 
+    font-size: 20px; 
+    font-weight: bold; 
+    margin: 10px 0; 
+}
+.buy-btn { 
+    background: #be185d; 
+    color: white; 
+    border: none; 
+    padding: 10px; 
+    width: 100%; 
+    border-radius: 5px; 
+    cursor: pointer; 
+}
+
+/* --- PRANK OVERLAY --- */
+.full-overlay { 
+    display: none; 
+    position: fixed; 
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    height: 100%; 
+    background: #000; 
+    z-index: 9999; 
+    justify-content: center; 
+    align-items: center; 
+}
+
+#matrix-canvas { 
+    position: absolute; 
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    height: 100%; 
+    opacity: 0.3; 
+    z-index: 1; 
+}
+
+#terminal { 
+    position: relative; 
+    z-index: 10; 
+    width: 90%; 
+    max-width: 800px; 
+    height: 80vh; 
+    background: rgba(0, 15, 0, 0.95); 
+    border: 2px solid #0f0; 
+    border-radius: 10px;
+    box-shadow: 0 0 50px #0f0; 
+    font-family: 'Share Tech Mono', monospace; 
+    color: #0f0; 
+    padding: 25px;
+}
+
+/* --- TERMINAL SHAKE ANIMATION --- */
+@keyframes shake {
+    0% { transform: translate(1px, 1px) rotate(0deg); }
+    10% { transform: translate(-1px, -2px) rotate(-1deg); }
+    20% { transform: translate(-3px, 0px) rotate(1deg); }
+    30% { transform: translate(3px, 2px) rotate(0deg); }
+    40% { transform: translate(1px, -1px) rotate(1deg); }
+    50% { transform: translate(-1px, 2px) rotate(-1deg); }
+    60% { transform: translate(-3px, 1px) rotate(0deg); }
+    70% { transform: translate(3px, 1px) rotate(-1deg); }
+    80% { transform: translate(-1px, -1px) rotate(1deg); }
+    90% { transform: translate(1px, 2px) rotate(0deg); }
+    100% { transform: translate(1px, -2px) rotate(-1deg); }
+}
+.shaking {
+    animation: shake 0.5s;
+    animation-iteration-count: infinite;
+}
+
+.alert { color: #ff003c; text-shadow: 0 0 10px #ff003c; }
+#monkey-pic { width: 250px; border: 3px solid #ff003c; box-shadow: 0 0 15px #ff003c; margin: 15px 0; }
+
+#progress-container { width: 100%; background: #002200; height: 15px; border: 1px solid #0f0; margin: 15px 0; }
+#progress-bar { width: 0%; height: 100%; background: #0f0; transition: width 0.4s; }
+
+/* THE ELUSIVE BUTTON */
+#end-btn { 
+    display: none; 
+    position: fixed; 
+    background: #ff003c; 
+    color: white; 
+    padding: 15px 35px; 
+    border: none; 
+    font-family: 'Orbitron', sans-serif; 
+    font-size: 16px; 
+    cursor: pointer; 
+    box-shadow: 0 0 20px #ff003c; 
+    z-index: 10001; 
+    border-radius: 5px; 
+    font-weight: bold;
+    top: 50%; 
+    left: 50%; 
+    transform: translate(-50%, -50%);
+    transition: top 0.2s ease-out, left 0.2s ease-out;
+}
+
+#repair-trigger { 
+    position: relative; 
+    z-index: 20; 
+    background: #000; 
+    color: #0f0; 
+    border: 2px solid #0f0; 
+    padding: 20px 40px; 
+    font-family: 'Orbitron', sans-serif; 
+    cursor: pointer; 
+}
+
+#safe-screen { 
+    display: none; 
+    position: fixed; 
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    height: 100%; 
+    background: #001f3f; 
+    z-index: 10002; 
+    color: #fff; 
+    text-align: center; 
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center; 
+    font-family: 'Orbitron', sans-serif; 
+}
